@@ -8,7 +8,7 @@ function winer(){
 if(rendom1 < rendom2){
     document.querySelector("h1").innerHTML="Player 2 wins";
     }else if(rendom1 === rendom2){
-    document.querySelector("h1").innerHTML="Drow"
+    document.querySelector("h1").innerHTML="Draw"
     }else {
         document.querySelector("h1").innerHTML="Player 1 wins"
     } 
